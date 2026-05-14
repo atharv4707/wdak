@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <!-- Step 1:
+         Character Encoding -->
+    <meta charset="UTF-8">
+
+    <!-- Step 2:
+         Responsive Viewport -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Simple Calculator</title>
+
+    <!-- Step 3:
+         JavaScript Code -->
+
+    <script>
+
+        // Function for Calculator Operations
+
+        function calculate()
+        {
+
+            // Step 4:
+            // Getting Input Values
+
+            let num1 = parseFloat(document.getElementById("num1").value);
+
+            let num2 = parseFloat(document.getElementById("num2").value);
+
+            let operation =
+            document.getElementById("operation").value;
+
+            let result;
+
+            // Step 5:
+            // Using Switch-Case Statement
+
+            switch(operation)
+            {
+
+                // Addition
+
+                case "+":
+
+                    result = num1 + num2;
+
+                    break;
+
+                // Subtraction
+
+                case "-":
+
+                    result = num1 - num2;
+
+                    break;
+
+                // Multiplication
+
+                case "*":
+
+                    result = num1 * num2;
+
+                    break;
+
+                // Division
+
+                case "/":
+
+                    result = num2 !== 0
+                    ? num1 / num2
+                    : "Cannot divide by zero";
+
+                    break;
+
+                // Invalid Operation
+
+                default:
+
+                    result = "Invalid Operation";
+
+            }
+
+            // Step 6:
+            // Displaying Result
+
+            document.getElementById("result").innerHTML =
+
+            "Result: " + result;
+
+        }
+
+    </script>
+
+</head>
+
+<body>
+
+    <!-- Step 7:
+         Heading -->
+
+    <h2>Simple Calculator</h2>
+
+    <!-- Step 8:
+         Input Fields -->
+
+    Number 1:
+
+    <input type="number" id="num1">
+
+    <br><br>
+
+    Number 2:
+
+    <input type="number" id="num2">
+
+    <br><br>
+
+    <!-- Step 9:
+         Operation Selection -->
+
+    Operation:
+
+    <select id="operation">
+
+        <option value="+">
+
+            Addition
+
+        </option>
+
+        <option value="-">
+
+            Subtraction
+
+        </option>
+
+        <option value="*">
+
+            Multiplication
+
+        </option>
+
+        <option value="/">
+
+            Division
+
+        </option>
+
+    </select>
+
+    <br><br>
+
+    <!-- Step 10:
+         Calculate Button -->
+
+    <button onclick="calculate()">
+
+        Calculate
+
+    </button>
+
+    <!-- Step 11:
+         Result Display -->
+
+    <p id="result"></p>
+
+</body>
+
+</html>
+
+
+
+
+
+
+
+
+Aim
+
+To write a JavaScript program for a simple calculator using functions and switch-case statement.
+
+Theory
+
+A calculator is a basic application program that performs arithmetic operations such as addition, subtraction, multiplication, and division. It is widely used to understand fundamental programming concepts and user interaction in web development.
+
+In JavaScript, these operations can be implemented using functions and control structures like the switch-case statement.
+
+Functions in JavaScript
+
+Functions are reusable blocks of code that perform a specific task. They help in organizing the program, improving readability, and reducing code repetition. A function can accept inputs (parameters), process them, and return a result. In a calculator program, functions are used to perform arithmetic operations based on user input.
+
+Switch-Case Statement
+
+The switch-case statement is a decision-making structure used to execute one block of code among many based on the value of an expression. It is more efficient than multiple if-else statements when there are several possible conditions.
+
+Working of Calculator Program
+
+In this program:
+
+The user enters two numbers.
+The user selects an arithmetic operation (+, −, ×, ÷).
+A JavaScript function is called when the user clicks the button.
+The switch-case statement checks the selected operation.
+The corresponding arithmetic operation is performed.
+The result is displayed dynamically on the webpage.
+Integration with HTML
+
+JavaScript is embedded in an HTML page to create an interactive user interface. This allows the calculator to run directly in the browser without any external software, making it simple and user-friendly.
+
+Algorithm
+Start the program.
+Create an HTML form to take input of two numbers.
+Provide options for arithmetic operations (+, −, ×, ÷).
+Create a JavaScript function for calculation.
+Use switch-case statement to select the operation.
+Perform the selected arithmetic operation.
+Display the result on the webpage.
+Stop the program.
+Conclusion
+
+Thus, the JavaScript program for a simple calculator using functions and switch-case statement was successfully implemented and executed. The program performs basic arithmetic operations efficiently and displays the result on a webpage, demonstrating the use of functions, decision-making statements, and DOM manipulation in JavaScript.

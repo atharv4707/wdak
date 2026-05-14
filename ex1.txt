@@ -1,0 +1,85 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+<title>Personal Details</title>
+</head>
+<body>
+<h2 align="center"><u>Personal Details</u></h2>
+<hr>
+<p><b>Name:</b> <i>ABC </i></p>
+<p><strong>Age:</strong> 22</p>
+<p><b>Gender:</b> <em>Female</em></p>
+<p><b>Qualification:</b> <u>Bachelor of Engineering</u></p>
+<p><b>Department:</b> <big>Computer Engineering</big></p>
+<p><b>Email:</b> <small>abc@example.com</small></p>
+<p><b>College:</b> <mark>ABC Engineering College</mark></p>
+<p><b>Old Contact No:</b> <del>9876543210</del></p>
+<p><b>New Contact No:</b> <ins>9123456789</ins></p>
+<p><b>Date of Birth:</b> 12<sup>th</sup> March 2002</p>
+<p><b>Chemistry Formula:</b> H<sub>2</sub>O</p>
+<p><b>Programming Language:</b> <code>HTML</code></p>
+<p><b>Address:</b></p>
+<pre>
+Pune,
+Maharashtra,
+India
+</pre>
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Aim
+
+To create a webpage displaying personal details using basic HTML formatting tags.
+
+Objectives
+To understand the use of HTML formatting tags.
+To learn how to display text in different styles.
+To create a structured webpage using HTML.
+To apply tags like bold, italic, underline, superscript, subscript, mark, and code.
+Theory
+
+HTML (HyperText Markup Language) is the standard markup language used to create web pages. It provides various tags to format and display content in an organized way.
+
+Formatting tags in HTML are used to change the appearance of text and improve readability. Some commonly used tags are:
+
+<b> for bold text
+<i> for italic text
+<u> for underlined text
+<strong> for important text
+<em> for emphasized text
+<mark> for highlighted text
+<del> for deleted text
+<ins> for inserted text
+<sup> for superscript text
+<sub> for subscript text
+<code> for displaying programming code
+<pre> for preformatted text
+
+These tags help in designing attractive and meaningful web pages.
+
+Conclusion
+
+Hence, we studied and implemented various HTML formatting tags to display personal details in a structured and formatted webpage.

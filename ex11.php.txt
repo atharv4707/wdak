@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <!-- Character Encoding -->
+
+    <meta charset="UTF-8">
+
+    <!-- Responsive Viewport -->
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>String Manipulation</title>
+
+    <style>
+
+        /* Centering Content */
+
+        body {
+
+            display: flex;
+            justify-content: center;
+            align-items: center;
+
+            height: 100vh;
+
+            margin: 0;
+
+            font-family: Arial, sans-serif;
+
+            background-color: #f2f2f2;
+
+        }
+
+        /* Main Container */
+
+        .container {
+
+            background-color: white;
+
+            padding: 30px;
+
+            border-radius: 10px;
+
+            box-shadow: 0px 0px 10px gray;
+
+            text-align: center;
+
+            width: 350px;
+
+        }
+
+        input,
+        select {
+
+            width: 90%;
+
+            padding: 8px;
+
+            margin-top: 5px;
+
+        }
+
+        input[type="submit"] {
+
+            background-color: blue;
+
+            color: white;
+
+            border: none;
+
+            cursor: pointer;
+
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+    <h2>String Manipulation</h2>
+
+    <!-- Form -->
+
+    <form method="POST">
+
+        <!-- String Input -->
+
+        <label>Enter String:</label>
+
+        <br>
+
+        <input type="text"
+               name="string"
+               required>
+
+        <br><br>
+
+        <!-- Operation Selection -->
+
+        <label>Select Operation:</label>
+
+        <br>
+
+        <select name="operation">
+
+            <option value="length">
+
+                Length
+
+            </option>
+
+            <option value="reverse">
+
+                Reverse
+
+            </option>
+
+            <option value="substring">
+
+                Substring
+
+            </option>
+
+        </select>
+
+        <br><br>
+
+        <!-- Submit Button -->
+
+        <input type="submit"
+               value="Perform Operation">
+
+    </form>
+
+<?php
+
+// Checking Form Submission
+
+if ($_SERVER["REQUEST_METHOD"] == "POST")
+{
+
+    // Getting Input Values
+
+    $str = $_POST['string'];
+
+    $operation = $_POST['operation'];
+
+    echo "<hr>";
+
+    echo "<h3>Result</h3>";
+
+    // Performing Operations
+
+    switch($operation)
+    {
+
+        // Length Operation
+
+        case "length":
+
+            echo "Length of String: "
+                 . strlen($str);
+
+            break;
+
+        // Reverse Operation
+
+        case "reverse":
+
+            echo "Reversed String: "
+                 . strrev($str);
+
+            break;
+
+        // Substring Operation
+
+        case "substring":
+
+            echo "Substring: "
+                 . substr($str, 0, 5);
+
+            break;
+
+        // Invalid Operation
+
+        default:
+
+            echo "Invalid Operation";
+
+    }
+
+}
+
+?>
+
+</div>
+
+</body>
+
+</html>
+
+
+
+
+
+
+
+
+Experiment No: 11
+ Aim
+Implement a PHP program for string manipulation (e.g., reverse ,length, substring).
+ Objectives
+•	To understand the concept of strings in PHP 
+•	To use built-in string functions like strlen(), strrev(), and substr() 
+•	To perform basic string operations such as length, reverse, and substring 
+•	To apply string manipulation in real-world applications 
+
+ Theory
+•	A string in PHP is a sequence of characters enclosed within single (' ') or double 
+(" ") quotes. Strings are widely used in web applications to handle user input such as names, messages, passwords, and other text data.
+•	String manipulation refers to performing operations on strings to modify or analyze them. PHP provides many built-in functions that make string handling simple and efficient.
+•	The strlen() function is used to determine the length of a string, including spaces. It is useful for validating input length. 
+•	The strrev() function is used to reverse a string, which can be helpful in certain applications like checking palindromes. 
+•	The substr() function is used to extract a part of a string by specifying the starting position and length.
+String manipulation plays an important role in tasks such as form validation, data processing, text formatting, and search operations. These operations are essential in developing dynamic and interactive web applications.
+
+
+
+
+
+
+Conclusion
+In this experiment, we learned how to perform basic string manipulation in PHP such as finding length, reversing a string, and extracting substrings using built-in functions.

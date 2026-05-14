@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sample Form</title>
+</head>
+<body>
+
+    <h2>Personal Information Form</h2>
+
+    <!-- The 'action' attribute specifies where to send the form data, 
+         and 'method' specifies the HTTP method (e.g., POST or GET) -->
+    <form action="/submit_page" method="POST">
+
+        <!-- Name Field -->
+        <label for="name">Name:</label>
+        <input type="text" id="name" name="name" required>
+        <br><br>
+
+        <!-- Email Field -->
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email" required>
+        <br><br>
+
+        <!-- Gender Field (Radio Buttons) -->
+        <label>Gender:</label>
+        <input type="radio" id="male" name="gender" value="male">
+        <label for="male">Male</label>
+        <input type="radio" id="female" name="gender" value="female">
+        <label for="female">Female</label>
+        <input type="radio" id="other" name="gender" value="other">
+        <label for="other">Other</label>
+        <br><br>
+
+        <!-- Date of Birth Field -->
+        <label for="dob">Date of Birth:</label>
+        <input type="date" id="dob" name="dob">
+        <br><br>
+
+        <!-- Submit Button -->
+        <input type="submit" value="Submit">
+
+    </form>
+
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+Aim
+
+To design a web page that includes an image, hyperlink, and a nested table using HTML.
+
+Objectives
+To understand the use of HTML tags for webpage design.
+To learn how to insert images in a webpage using the <img> tag.
+To create hyperlinks using the <a> tag.
+To design tables and nested tables using HTML table tags.
+To understand basic CSS styling for tables and webpage elements.
+Theory
+
+HTML (HyperText Markup Language) is the standard markup language used to create and structure web pages. It uses different tags to display text, images, hyperlinks, tables, and multimedia content in a web browser.
+
+In this experiment, various HTML elements are used to design a webpage:
+
+The <img> tag is used to display images on the webpage.
+The <a> tag is used to create hyperlinks that allow navigation between web pages.
+The <table> tag is used to organize data in rows and columns.
+A nested table is created by placing one table inside another table cell.
+CSS styling is applied using the <style> tag to improve the appearance of tables and content.
+
+HTML helps in creating user-friendly and interactive web pages that can be viewed on different platforms and browsers.
+
+Conclusion
+
+Hence, we studied and implemented a web page containing an image, hyperlink, and nested table using HTML and CSS.

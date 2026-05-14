@@ -1,0 +1,42 @@
+/* Step 8:
+   Styling External CSS Heading */
+
+h2.external {
+
+    color: purple;
+    font-family: 'Courier New', Courier, monospace;
+    text-align: center;
+
+}
+
+/* Step 9:
+   Styling External CSS Table */
+
+table.external {
+
+    width: 60%;
+    border-collapse: collapse;
+    margin: 10px auto;
+
+}
+
+/* Step 10:
+   Styling External CSS Table Cells */
+
+table.external th,
+table.external td {
+
+    border: 1px solid blue;
+    padding: 8px;
+    text-align: left;
+
+}
+
+/* Step 11:
+   Styling External CSS Table Heading */
+
+table.external th {
+
+    background-color: lightyellow;
+
+}

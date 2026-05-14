@@ -1,0 +1,67 @@
+// Step 7:
+// Selecting Form and Adding Submit Event
+
+document.getElementById("myForm").addEventListener("submit", function(event)
+{
+
+    // Prevent Form Submission
+    event.preventDefault();
+
+    // Step 8:
+    // Getting Input Values
+
+    let name = document.getElementById("name").value.trim();
+
+    let email = document.getElementById("email").value.trim();
+
+    let password = document.getElementById("password").value.trim();
+
+    let error = document.getElementById("error");
+
+    // Clearing Previous Error Message
+    error.textContent = "";
+
+    // Step 9:
+    // Empty Field Validation
+
+    if(name === "" || email === "" || password === "")
+    {
+
+        error.textContent = "All fields are required.";
+
+        return;
+
+    }
+
+    // Step 10:
+    // Email Validation using Regular Expression
+
+    let emailPattern = /^[^ ]+@[^ ]+\.[a-z]{2,3}$/;
+
+    if(!email.match(emailPattern))
+    {
+
+        error.textContent = "Enter valid email address.";
+
+        return;
+
+    }
+
+    // Step 11:
+    // Password Length Validation
+
+    if(password.length < 6)
+    {
+
+        error.textContent = "Password must be at least 6 characters.";
+
+        return;
+
+    }
+
+    // Step 12:
+    // Successful Form Submission Message
+
+    alert("Form submitted successfully!");
+
+});

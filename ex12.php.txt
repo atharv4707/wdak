@@ -1,0 +1,250 @@
+<?php
+
+// Step 1:
+// Start Session
+
+session_start();
+
+// Step 2:
+// Create Array if not Exists
+
+if (!isset($_SESSION['values']))
+{
+    $_SESSION['values'] = [];
+}
+
+// Step 3:
+// Add Value to Array
+
+if ($_SERVER["REQUEST_METHOD"] == "POST"
+    && !empty($_POST['newValue']))
+{
+
+    $newValue = $_POST['newValue'];
+
+    // Add Value to Array
+
+    $_SESSION['values'][] = $newValue;
+
+}
+
+?>
+
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+
+    <!-- Character Encoding -->
+
+    <meta charset="UTF-8">
+
+    <!-- Responsive Viewport -->
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>PHP Array Storage</title>
+
+    <style>
+
+        body {
+
+            font-family: Arial, sans-serif;
+
+            background-color: #f4f4f9;
+
+            display: flex;
+
+            justify-content: center;
+
+            align-items: flex-start;
+
+            padding-top: 50px;
+
+        }
+
+        .container {
+
+            background-color: #fff;
+
+            padding: 30px 40px;
+
+            border-radius: 10px;
+
+            box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+
+            width: 400px;
+
+        }
+
+        h2 {
+
+            text-align: center;
+
+            color: #333;
+
+        }
+
+        input[type="text"] {
+
+            width: 100%;
+
+            padding: 10px;
+
+            margin: 8px 0 15px 0;
+
+            border: 1px solid #ccc;
+
+            border-radius: 6px;
+
+            box-sizing: border-box;
+
+        }
+
+        input[type="submit"] {
+
+            width: 100%;
+
+            background-color: #2874a6;
+
+            color: white;
+
+            padding: 12px 20px;
+
+            border: none;
+
+            border-radius: 6px;
+
+            cursor: pointer;
+
+            font-size: 16px;
+
+        }
+
+        input[type="submit"]:hover {
+
+            background-color: #21618c;
+
+        }
+
+        .output {
+
+            background-color: #e9f7ef;
+
+            border-left: 6px solid #28a745;
+
+            padding: 10px 15px;
+
+            margin-top: 20px;
+
+            border-radius: 6px;
+
+        }
+
+        ul {
+
+            padding-left: 20px;
+
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+    <h2>Store Values in Array</h2>
+
+    <!-- Form -->
+
+    <form method="post" action="">
+
+        Enter Value:
+
+        <input type="text"
+               name="newValue"
+               required>
+
+        <input type="submit"
+               value="Add to Array">
+
+    </form>
+
+    <!-- Display Array Values -->
+
+    <?php if (!empty($_SESSION['values'])): ?>
+
+    <div class="output">
+
+        <h3>Array Values:</h3>
+
+        <ul>
+
+            <?php foreach ($_SESSION['values'] as $index => $value): ?>
+
+                <li>
+
+                    <?php echo htmlspecialchars($value); ?>
+
+                </li>
+
+            <?php endforeach; ?>
+
+        </ul>
+
+    </div>
+
+    <?php endif; ?>
+
+</div>
+
+</body>
+
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Experiment No: 12
+ Aim
+Create a PHP script to store and display values in an array
+
+Objectives
+•	To understand the concept of arrays in PHP 
+•	To learn how to store multiple values in a single variable 
+•	To display array elements using for loop and foreach loop 
+•	To apply arrays in real-world applications 
+
+Theory
+•	An array in PHP is a data structure that allows storing multiple values in a single variable. Instead of creating separate variables for each value, arrays help in organizing data efficiently.
+
+•	PHP supports different types of arrays such as indexed arrays, associative arrays, and multidimensional arrays. In this experiment, we use an indexed array where elements are stored with numeric indexes starting from 0.
+
+
+•	Arrays are useful in many real-world applications such as storing student names, product lists, marks, and more. PHP provides built-in functions like count() to determine the number of elements in an array.
+
+•	Loops like for loop and foreach loop are commonly used to access and display array elements. The foreach loop is especially useful because it automatically iterates through all elements of the array without using index values.
+
+
+
+
+
+
+Conclusion 
+In this experiment, we learned how to store and display values using arrays in PHP. Arrays make data handling easier, and loops help in accessing elements efficiently in web applications.
+

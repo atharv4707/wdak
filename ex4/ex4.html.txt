@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>CSS Styling Example</title>
+
+    <!-- Step 1:
+         Linking External CSS File -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Step 2:
+         Applying Internal CSS -->
+    <style>
+
+        /* Styling Main Heading */
+        h1 {
+            color: darkblue;
+            font-family: Arial, sans-serif;
+            text-align: center;
+        }
+
+        /* Styling Table */
+        table {
+            width: 80%;
+            border-collapse: collapse;
+            margin: 20px auto;
+        }
+
+        /* Styling Table Cells */
+        th, td {
+            border: 2px solid black;
+            padding: 10px;
+            text-align: center;
+        }
+
+        /* Styling Table Heading */
+        th {
+            background-color: lightgray;
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <!-- Step 3:
+         Internal CSS Styled Heading -->
+    <h1>Student Information</h1>
+
+    <!-- Step 4:
+         Internal CSS Styled Table -->
+    <table>
+
+        <tr>
+            <th>Roll No</th>
+            <th>Name</th>
+            <th>Grade</th>
+        </tr>
+
+        <tr>
+            <td>1</td>
+            <td>John</td>
+            <td>A</td>
+        </tr>
+
+        <tr>
+            <td>2</td>
+            <td>Mary</td>
+            <td>B</td>
+        </tr>
+
+    </table>
+
+    <!-- Step 5:
+         Applying Inline CSS -->
+    <h2 style="color: green;
+               font-family: Verdana;
+               text-align: center;">
+
+        Inline Styled Heading
+
+    </h2>
+
+    <!-- Step 6:
+         External CSS Styled Heading -->
+    <h2 class="external">
+
+        External CSS Styled Table
+
+    </h2>
+
+    <!-- Step 7:
+         External CSS Styled Table -->
+    <table class="external">
+
+        <tr>
+            <th>Subject</th>
+            <th>Marks</th>
+        </tr>
+
+        <tr>
+            <td>Math</td>
+            <td>95</td>
+        </tr>
+
+        <tr>
+            <td>Science</td>
+            <td>90</td>
+        </tr>
+
+    </table>
+
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Aim
+
+To apply Internal, External, and Inline CSS to style headings and tables in a web page.
+
+Objectives
+To understand different methods of applying CSS.
+To style headings and tables using CSS.
+To learn the use of internal, external, and inline CSS.
+To apply CSS properties such as color, font, border, padding, and background color.
+Theory
+
+CSS (Cascading Style Sheets) is used to style and design HTML webpages. It controls the appearance of web elements such as text, tables, images, and layouts. CSS improves the presentation of webpages and makes them more attractive and user-friendly.
+
+There are three types of CSS:
+
+Inline CSS
+Inline CSS is applied directly inside an HTML tag using the style attribute. It affects only that specific element.
+Internal CSS
+Internal CSS is written inside the <style> tag within the <head> section of an HTML document. It is used to style a single webpage.
+External CSS
+External CSS is written in a separate .css file and linked to the HTML document using the <link> tag. It allows the same styles to be used across multiple webpages.
+
+In this experiment, CSS properties such as color, font-family, border, padding, text-align, and background-color are used to style headings and tables.
+
+CSS helps in separating webpage content from design, making webpages easier to maintain and visually appealing.
+
+Conclusion
+
+Hence, we studied and implemented Internal, External, and Inline CSS methods to style headings and tables in a webpage.

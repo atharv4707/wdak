@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <!-- Step 1:
+         Character Encoding -->
+    <meta charset="UTF-8">
+
+    <!-- Step 2:
+         Responsive Viewport -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Responsive Bootstrap Page</title>
+
+    <!-- Step 3:
+         Bootstrap CSS CDN Link -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+          rel="stylesheet">
+
+</head>
+
+<body>
+
+    <!-- Step 4:
+         Navigation Bar Component -->
+
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+
+        <div class="container-fluid">
+
+            <!-- Website Logo/Title -->
+            <a class="navbar-brand" href="#">
+                My Responsive Site
+            </a>
+
+            <!-- Mobile Toggle Button -->
+            <button class="navbar-toggler"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#navbarNav">
+
+                <span class="navbar-toggler-icon"></span>
+
+            </button>
+
+            <!-- Navigation Menu -->
+            <div class="collapse navbar-collapse" id="navbarNav">
+
+                <ul class="navbar-nav">
+
+                    <li class="nav-item">
+                        <a class="nav-link active" href="#">
+                            Home
+                        </a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">
+                            Features
+                        </a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">
+                            About
+                        </a>
+                    </li>
+
+                </ul>
+
+            </div>
+
+        </div>
+
+    </nav>
+
+    <!-- Step 5:
+         Main Content Area -->
+
+    <main class="container mt-4">
+
+        <!-- Bootstrap Jumbotron Section -->
+        <div class="p-5 mb-4 bg-light rounded-3">
+
+            <div class="container-fluid py-5">
+
+                <h1 class="display-5 fw-bold">
+                    Welcome to Bootstrap Grid Layout
+                </h1>
+
+                <p class="col-md-8 fs-4">
+
+                    This is a responsive webpage example using Bootstrap Grid
+                    System and Components.
+
+                </p>
+
+                <!-- Bootstrap Button -->
+                <button class="btn btn-primary btn-lg">
+
+                    Learn More
+
+                </button>
+
+            </div>
+
+        </div>
+
+        <!-- Step 6:
+             Responsive Grid System -->
+
+        <div class="row g-4">
+
+            <!-- Column 1 -->
+
+            <div class="col-12 col-sm-6 col-lg-4">
+
+                <div class="card shadow-sm">
+
+                    <div class="card-body">
+
+                        <h5 class="card-title">
+                            Responsive Column 1
+                        </h5>
+
+                        <p class="card-text">
+
+                            This column changes size according to screen width.
+
+                        </p>
+
+                        <a href="#" class="btn btn-outline-primary">
+
+                            View Details
+
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- Column 2 -->
+
+            <div class="col-12 col-sm-6 col-lg-4">
+
+                <div class="card shadow-sm">
+
+                    <div class="card-body">
+
+                        <h5 class="card-title">
+                            Responsive Column 2
+                        </h5>
+
+                        <p class="card-text">
+
+                            Bootstrap Grid automatically adjusts layout.
+
+                        </p>
+
+                        <a href="#" class="btn btn-outline-primary">
+
+                            View Details
+
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- Column 3 -->
+
+            <div class="col-12 col-sm-12 col-lg-4">
+
+                <div class="card shadow-sm">
+
+                    <div class="card-body">
+
+                        <h5 class="card-title">
+                            Responsive Column 3
+                        </h5>
+
+                        <p class="card-text">
+
+                            Bootstrap uses a 12-column responsive system.
+
+                        </p>
+
+                        <a href="#" class="btn btn-outline-primary">
+
+                            View Details
+
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </main>
+
+    <!-- Step 7:
+         Footer Component -->
+
+    <footer class="mt-5 py-4 bg-dark text-white text-center">
+
+        <div class="container">
+
+            <p>
+
+                © 2026 My Responsive Site. All rights reserved.
+
+            </p>
+
+        </div>
+
+    </footer>
+
+    <!-- Step 8:
+         Bootstrap JavaScript Bundle -->
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js">
+
+    </script>
+
+</body>
+
+</html>
+
+
+
+
+
+
+
+
+Aim
+
+To develop a responsive web page using Bootstrap Grid System and Bootstrap Components.
+
+Objectives
+To understand the concept of responsive web design.
+To learn the use of Bootstrap framework for webpage development.
+To create flexible layouts using Bootstrap Grid System.
+To use Bootstrap components such as navbar, cards, buttons, and footer.
+To design webpages that adapt to different screen sizes and devices.
+Theory
+
+Bootstrap is a popular front-end framework used for designing responsive and mobile-friendly web pages. It provides pre-designed CSS classes and JavaScript components that help developers create attractive and responsive websites quickly and efficiently.
+
+Responsive web design means designing webpages that automatically adjust their layout, images, and content according to different screen sizes such as desktops, laptops, tablets, and mobile phones.
+
+Bootstrap uses a 12-column grid system to create flexible layouts. The grid system is based on classes such as:
+
+container
+row
+col
+
+These classes help organize webpage content into rows and columns that automatically resize depending on the screen size.
+
+Bootstrap also provides ready-made components like:
+
+Navbar
+Buttons
+Cards
+Footer
+Forms
+
+Utility classes such as:
+
+p-* for padding
+m-* for margin
+text-* for text styling
+bg-* for background color
+
+are used to style the webpage easily without writing extra CSS.
+
+The viewport meta tag:
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+is important for responsive design because it allows the webpage to fit properly on different devices.
+
+Bootstrap improves user experience, reduces development time, and helps create modern responsive websites efficiently.
+
+Conclusion
+
+Hence, we studied and implemented a responsive web page using Bootstrap Grid System and Bootstrap Components.

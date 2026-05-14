@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <!-- Step 1:
+         Character Encoding -->
+    <meta charset="UTF-8">
+
+    <!-- Step 2:
+         Responsive Viewport -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Dynamic Content using DOM</title>
+
+    <!-- Step 3:
+         JavaScript Code -->
+
+    <script>
+
+        // Function to change webpage content dynamically
+
+        function changeContent()
+        {
+
+            // Step 4:
+            // Selecting element using getElementById()
+
+            document.getElementById("demo").innerHTML =
+
+            // Step 5:
+            // Changing content dynamically
+
+            "Welcome! The content has been changed dynamically using JavaScript DOM.";
+
+        }
+
+    </script>
+
+</head>
+
+<body>
+
+    <!-- Step 6:
+         Heading -->
+
+    <h2>JavaScript DOM Example</h2>
+
+    <!-- Step 7:
+         Paragraph Element -->
+
+    <p id="demo">
+
+        Click the button to change this text.
+
+    </p>
+
+    <!-- Step 8:
+         Button with onclick Event -->
+
+    <button onclick="changeContent()">
+
+        Click Here
+
+    </button>
+
+</body>
+
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+
+Aim
+
+To create a webpage that uses JavaScript and the Document Object Model (DOM) to dynamically display and modify content.
+
+Objectives
+To understand the concept of DOM in JavaScript.
+To learn how JavaScript interacts with HTML elements.
+To dynamically change webpage content using DOM methods.
+To create interactive webpages using JavaScript events.
+To improve webpage interactivity and user experience.
+Theory
+
+The Document Object Model (DOM) is a programming interface for HTML and XML documents. It represents the structure of a webpage as a tree of objects, where each HTML element is treated as a node.
+
+When a webpage loads in the browser, the browser converts the HTML document into a DOM structure. JavaScript can then access and manipulate these elements dynamically without refreshing the webpage.
+
+JavaScript interacts with the DOM to:
+
+Change text or HTML content
+Modify styles and attributes
+Create or remove elements
+Respond to user actions such as button clicks
+
+Some commonly used DOM methods are:
+
+getElementById() → selects an element using its ID
+getElementsByClassName() → selects elements using class name
+querySelector() → selects elements using CSS selectors
+createElement() → creates new HTML elements
+appendChild() → adds elements to the webpage
+
+The innerHTML property is used to change the content inside an HTML element dynamically.
+
+In this experiment, JavaScript is used with DOM manipulation to change webpage content when a button is clicked. DOM manipulation helps create dynamic and interactive web applications and improves user experience.
+
+Conclusion
+
+Hence, we studied and implemented JavaScript DOM manipulation to dynamically display and modify webpage content successfully.

@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <!-- Step 1:
+         Character Encoding -->
+    <meta charset="UTF-8">
+
+    <!-- Step 2:
+         Responsive Viewport -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Form Validation</title>
+
+    <!-- Step 3:
+         Linking External JavaScript File -->
+    <script src="validation.js" defer></script>
+
+</head>
+
+<body>
+
+    <!-- Step 4:
+         Form Heading -->
+    <h2>Registration Form</h2>
+
+    <!-- Step 5:
+         Creating Form -->
+
+    <form id="myForm">
+
+        <!-- Name Input Field -->
+        <label>Name:</label>
+
+        <input type="text" id="name">
+
+        <br><br>
+
+        <!-- Email Input Field -->
+        <label>Email:</label>
+
+        <input type="text" id="email">
+
+        <br><br>
+
+        <!-- Password Input Field -->
+        <label>Password:</label>
+
+        <input type="password" id="password">
+
+        <br><br>
+
+        <!-- Submit Button -->
+        <button type="submit">
+
+            Submit
+
+        </button>
+
+    </form>
+
+    <!-- Step 6:
+         Error Message Display -->
+
+    <p id="error" style="color:red;"></p>
+
+</body>
+
+</html>
+
+
+
+
+
+
+
+Aim
+
+To design a web form and implement client-side validation using JavaScript to check empty fields and validate email format.
+
+Objectives
+To understand client-side form validation.
+To validate empty input fields using JavaScript.
+To validate email format using Regular Expressions (Regex).
+To prevent form submission if validation fails.
+To improve user interaction and data accuracy.
+Theory
+
+JavaScript is a scripting language used to make web pages interactive and dynamic. It is widely used in modern web development for form validation, animations, event handling, and interactive user interfaces.
+
+Form validation is the process of checking whether user input is correct and complete before submitting the form data. Validation helps improve data accuracy and prevents incorrect or incomplete information from being submitted.
+
+There are two types of validation:
+
+Client-Side Validation
+Client-side validation is performed in the user's browser using JavaScript before the data is sent to the server. It provides immediate feedback to users and reduces server load.
+Server-Side Validation
+Server-side validation is performed on the server after the form is submitted using languages such as PHP, Java, or Python.
+
+In this experiment, JavaScript is used to:
+
+Check whether input fields are empty.
+Validate the email format using Regular Expressions (Regex).
+Check password length conditions.
+Display error messages if validation fails.
+Prevent form submission using event.preventDefault().
+
+Some important JavaScript methods used are:
+
+getElementById() → selects HTML elements.
+addEventListener() → handles form submission events.
+trim() → removes extra spaces from input values.
+
+JavaScript validation improves user experience, reduces invalid data entry, and makes web applications more efficient and secure.
+
+Conclusion
+
+Hence, we studied and implemented client-side form validation using JavaScript to validate empty fields, email format, and password conditions successfully.

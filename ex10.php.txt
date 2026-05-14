@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <!-- Character Encoding -->
+    <meta charset="UTF-8">
+
+    <!-- Responsive Viewport -->
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>POST Method Form</title>
+
+    <style>
+
+        /* Centering Whole Page */
+
+        body {
+
+            display: flex;
+            justify-content: center;
+            align-items: center;
+
+            height: 100vh;
+
+            margin: 0;
+
+            font-family: Arial, sans-serif;
+
+            background-color: #f2f2f2;
+
+        }
+
+        /* Main Container */
+
+        .container {
+
+            background-color: white;
+
+            padding: 30px;
+
+            border-radius: 10px;
+
+            box-shadow: 0px 0px 10px gray;
+
+            text-align: center;
+
+            width: 300px;
+
+        }
+
+        /* Input Styling */
+
+        input {
+
+            width: 90%;
+
+            padding: 8px;
+
+            margin-top: 5px;
+
+        }
+
+        /* Submit Button */
+
+        input[type="submit"] {
+
+            background-color: blue;
+
+            color: white;
+
+            border: none;
+
+            cursor: pointer;
+
+        }
+
+        /* Result Section */
+
+        .result {
+
+            margin-top: 20px;
+
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+<?php
+
+// Greeting Function
+
+function greeting()
+{
+
+    echo "<h1>Welcome!</h1>";
+
+}
+
+// Calling Greeting Function
+
+greeting();
+
+?>
+
+<!-- Form -->
+
+<form action=""
+      method="POST">
+
+    <!-- Name Field -->
+
+    <label for="name">
+
+        Name:
+
+    </label>
+
+    <br>
+
+    <input type="text"
+           id="name"
+           name="name"
+           required>
+
+    <br><br>
+
+    <!-- Email Field -->
+
+    <label for="email">
+
+        Email:
+
+    </label>
+
+    <br>
+
+    <input type="email"
+           id="email"
+           name="email"
+           required>
+
+    <br><br>
+
+    <!-- Submit Button -->
+
+    <input type="submit"
+           value="Submit">
+
+</form>
+
+<!-- Result Directly Below Button -->
+
+<div class="result">
+
+<?php
+
+// Checking POST Method
+
+if ($_SERVER["REQUEST_METHOD"] == "POST")
+{
+
+    // Collecting Form Data
+
+    $name = $_POST['name'];
+
+    $email = $_POST['email'];
+
+    // Displaying Submitted Data
+
+    echo "<h3>Form Input Received</h3>";
+
+    echo "<p><strong>Name:</strong> "
+         . htmlspecialchars($name)
+         . "</p>";
+
+    echo "<p><strong>Email:</strong> "
+         . htmlspecialchars($email)
+         . "</p>";
+
+}
+
+?>
+
+</div>
+
+</div>
+
+</body>
+
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+Experiment No: 10
+ 
+Aim: Write a PHP program to accept form input and display it using th ePOST method.
+Objectives:
+To create a PHP program that accepts and displays form input using the POST method, you need two parts: an HTML form and a PHP script to process the submission. The following example uses a single file for simplicity, checking if the form has been submitted before displaying the data. 
+ 
+. 
+Key Concepts
+●	method="POST": This HTML attribute in the <form> tag specifies that the data should be sent using the HTTP POST method.
+●	$_POST superglobal: This is a PHP superglobal array used to collect data sent with the POST method. The keys of the array match the name attributes of the form inputs (e.g., $_POST['name']).
+●	$_SERVER["REQUEST_METHOD"]: This PHP variable is used to check if the current request method is POST, ensuring the display logic only runs after the form is submitted.
+●	htmlspecialchars(): This function is crucial for security. It converts special characters into HTML entities, preventing Cross-Site Scripting (XSS) attacks by ensuring user input is treated as text to be displayed, not as executable HTML or scripts. 
+
+Conclusion:
+We have studied a PHP program to accept form input and display it using the POST method.
+
+
